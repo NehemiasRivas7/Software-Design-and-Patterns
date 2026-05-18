@@ -1,0 +1,38 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+
+# Env files
+.env
+
+# OS and editor files
+.DS_Store
+.Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Build / output
+dist/
+build/
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+
+# Cache
+/.cache
+.parcel-cache/
+
+# Packages
+*.tgz
+
+# OneDrive
+~$*
+
